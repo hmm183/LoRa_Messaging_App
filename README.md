@@ -10,6 +10,16 @@ LoRa Communicator enables secure, off-grid peer-to-peer communication by pairing
 
 <br/>
 
+## 👥 Contributors
+
+| Contributor | Role | Key Contributions |
+| --- | --- | --- |
+| **Argha Saha** ([@oddproblem](https://github.com/oddproblem)) | Project Initialization & BLE/LoRa Foundation | Bootstrapped the Flutter application structure and implemented the initial BLE + LoRa message send/receive communication pipeline. |
+| **Priyanshu Upadhyay** ([@priyanshuu-02](https://github.com/priyanshuu-02)) | Encryption, Chunking, Media & Firmware | Led the glassmorphism UI overhaul, AES-256-GCM encryption, contact ID mapping, co-developed 200-byte payload chunking/reassembly and image/voice-note prototyping (`packet_framer_service.dart`, `audio_service.dart`, `image_service.dart`, `voice_note_bubble.dart`), and authored the Heltec LoRa-BLE bridge firmware (`firmware/heltec_lora_ble_bridge.ino`). |
+| **Vrishank Raina** ([@hmm183](https://github.com/hmm183)) | Chunking, Media Prototyping, Stability & Docs | Co-developed the 200-byte payload chunking/reassembly pipeline and image/voice-note prototyping, added transmission progress tracking (`TransmissionProgress`), higher-quality image handling and BLE disconnect stability fixes (`ble_service.dart`, `image_bubble.dart`, `chat_screen.dart`), technical docs (`docs/FEATURES.md`, `docs/LOGIC.md`), and README showcase captures (`lora_readme_images/`). |
+
+<br/>
+
 ## ✨ Features
 
 | Feature | Description |
